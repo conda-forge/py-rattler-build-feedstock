@@ -1,6 +1,6 @@
 context:
   name: py-rattler-build
-  version: "0.81.0"
+  version: "0.82.0"
   # fix is coming in rattler-build. Currently need to force usage so that it is recognized in `match`
   python_min: ${{ python_min }}
 
@@ -11,7 +11,7 @@ package:
 source:
   # Use the GitHub tarball: the PyPI sdist upload is currently broken upstream
   url: https://github.com/prefix-dev/rattler-build/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: e4796afaeabb93094dfb990c9718ddf420f96a8c468845afcbb3dd48bba1dbc8
+  sha256: 9b06f15e8ec22bc892832531ae36db344938271e9f944872bd5c7ed10c5eddb4
 
 build:
   number: 0
